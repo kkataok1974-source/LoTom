@@ -20,17 +20,6 @@
 };
 
 / {
-    behaviors {
-        bottom_rotate: behavior_sensor_rotate_bottom {
-            compatible = "zmk,behavior-runtime-sensor-rotate";
-            label = "ENCODER_BOTTOM";
-            #sensor-binding-cells = <0>;
-            cw-binding = <&inc_dec_msc SCRL_UP>;
-            ccw-binding = <&inc_dec_msc SCRL_DOWN>;
-            tap-ms = <20>;
-        };
-    };
-
     keymap: keymap {
         compatible = "zmk,keymap";
 
@@ -43,7 +32,7 @@
 &kp LCTRL   &kp LEFT_ALT   &kp LEFT_COMMAND  &kp LEFT_SHIFT  &lt 4 SPACE  &kp LG(SPACE)     &kp ENTER          &lt 3 BACKSPACE  &lt 2 ESCAPE  &kp RIGHT_BRACKET
             >;
 
-            sensor-bindings = <&bottom_rotate>, <&none>;
+            sensor-bindings = <&none>, <&none>;
         };
 
         MOUSE {
@@ -55,7 +44,7 @@
 &kp LCTRL  &kp LEFT_ALT  &kp LEFT_COMMAND  &kp LEFT_SHIFT  &trans  &trans  &trans  &mo 3   &trans    &trans
             >;
 
-            sensor-bindings = <&bottom_rotate>, <&none>;
+            sensor-bindings = <&none>, <&none>;
         };
 
         SCROLL {
@@ -67,7 +56,7 @@
 &kp F12     &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&bottom_rotate>, <&none>;
+            sensor-bindings = <&none>, <&none>;
         };
 
         ARROW {
@@ -79,7 +68,7 @@
 &trans     &trans                  &trans         &trans                   &trans             &trans  &trans  &trans  &trans              &trans
             >;
 
-            sensor-bindings = <&bottom_rotate>, <&none>;
+            sensor-bindings = <&none>, <&none>;
         };
 
         NUM {
@@ -91,7 +80,7 @@
 &trans                   &trans        &trans        &trans                &trans        &trans  &trans  &kp LEFT_SHIFT   &trans        &trans
             >;
 
-            sensor-bindings = <&bottom_rotate>, <&none>;
+            sensor-bindings = <&none>, <&none>;
         };
 
         FUNCTION {
@@ -103,7 +92,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans   &trans  &trans  &kp F12
             >;
 
-            sensor-bindings = <&bottom_rotate>, <&none>;
+            sensor-bindings = <&none>, <&none>;
         };
 
         BT {
@@ -115,7 +104,7 @@
 &studio_unlock  &trans     &trans     &trans     &trans  &trans  &trans  &trans      &trans      &trans
             >;
 
-            sensor-bindings = <&bottom_rotate>, <&none>;
+            sensor-bindings = <&none>, <&none>;
         };
     };
 };

@@ -22,7 +22,7 @@
 / {
     behaviors {
         scroll_up_down: behavior_sensor_rotate_mouse {
-            compatible = "zmk,behavior-runtime-sensor-rotate";
+            compatible = "zmk,behavior-sensor-rotate";
             label = "ENCODER_MSC_DOWN_UP";
             #sensor-binding-cells = <0>;
             cw-binding = <&msc SCRL_DOWN>;
